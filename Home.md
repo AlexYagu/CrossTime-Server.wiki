@@ -1,1 +1,1 @@
-Welcome to the CrossTime-Server wiki!
+Bienvenido a la guia del server CrossTime.
