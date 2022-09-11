@@ -3,7 +3,7 @@ En el server existen diversos items que podras obtener en diferentes areas, mesa
 ## Menu:
    ### Backpack / Mochilas
 - ### Llave : 
-
+Se usa para abrir las mochilas.
 
 - ### Mochila Pequeña:
 La más pequeña de las mochilas. Tamaño de pecho normal.
