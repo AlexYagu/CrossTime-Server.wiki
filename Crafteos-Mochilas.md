@@ -13,7 +13,23 @@ La más pequeña de las mochilas. Tamaño de pecho normal.
 Una mochila bastante grande. Tamaño de pecho doble.
 ![](https://raw.githubusercontent.com/divisionind/BackpacksRemastered/master/screenshots/backpack-large.png)
 
-- ### Mochila Vinculado : 
+- ### Vinculado : 
 Una mochila capaz de interactuar con muchos tipos diferentes de contenedores: cofres, cofres dobles, hornos, etc. Funciona a cualquier distancia, incluso a través de las dimensiones. Es la mochila definitiva.
 ![](https://raw.githubusercontent.com/divisionind/BackpacksRemastered/master/screenshots/backpack-linked.png)
    ### Plugin 
+
+- ### Combinado : 
+Una mochila que puede almacenar varias mochilas para un uso rápido.
+![](https://raw.githubusercontent.com/divisionind/BackpacksRemastered/master/screenshots/backpack-combined.png)
+
+- ### Artesanía : 
+Una mesa de artesanía en una mochila.
+![](https://raw.githubusercontent.com/divisionind/BackpacksRemastered/master/screenshots/backpack-craft.png)
+
+- ### Ender : 
+Un endercofre en una mochila.
+![](https://raw.githubusercontent.com/divisionind/BackpacksRemastered/master/screenshots/backpack-ender.png)
+
+- ### Horno : 
+El primero de su tipo en un horno portátil.
+![](https://raw.githubusercontent.com/divisionind/BackpacksRemastered/master/screenshots/backpack-furnace.png)
