@@ -2,6 +2,6 @@ En el server existen diversos comandos que en su mayoría están habilitados par
 En el siguiente menu podras encontrar de los comandos esenciales hasta de diferentes plugins.
 
 ## Menu:
-   # Esenciales
+   ### Esenciales
 
 
