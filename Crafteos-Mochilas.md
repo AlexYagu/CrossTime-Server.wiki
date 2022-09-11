@@ -3,7 +3,8 @@ En el server existen diversos items que podras obtener en diferentes areas, mesa
 Para poder abir las mochilas deberas usar la pluma(llave) teniendo equipado la mochila en el slot de la pechera.
 - Pd: se pueden stalkear mochilas dentro de mochilas (Usalo para optimizar espacio y organizarte mejor.)
 - Pd 2: Tambien puedes cambiarle el nombre en los yunques para poder identificarlos mejor
-   ### Backpack / Mochilas
+
+   ## Backpack / Mochilas
 - ### Llave para abrir las mochilas:
 ![](https://raw.githubusercontent.com/divisionind/BackpacksRemastered/master/screenshots/backpack-key.png)
 - ### Mochila Pequeña:
