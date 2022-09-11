@@ -3,8 +3,8 @@ En el siguiente menu podras encontrar de los comandos esenciales hasta de difere
 
 ## Menu:
    ### Esenciales
-           Home y Sethome
-           *aa
+      /Sethome [Este comando es usado para que las coordenadas en el que estas parado sea tu casa "home"]
+      /Home : [Este comando es usado para volver a tu casa marcado con el comando anterior "/sethome"]
 
    ### Plugin 
 
