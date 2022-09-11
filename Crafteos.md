@@ -2,15 +2,15 @@ En el server existen diversos items que podras obtener en diferentes areas, mesa
 
 ## Menu:
    ### Backpack / Mochilas
--Llave : se usa para abrir las mochilas.
+- Llave : se usa para abrir las mochilas.
 ![](https://raw.githubusercontent.com/divisionind/BackpacksRemastered/master/screenshots/backpack-key.png)
 
--Mochila Pequeña - La más pequeña de las mochilas. Tamaño de pecho normal.
+- Mochila Pequeña - La más pequeña de las mochilas. Tamaño de pecho normal.
 ![](https://raw.githubusercontent.com/divisionind/BackpacksRemastered/master/screenshots/backpack-small.png)
 
--Mochila Grande : una mochila bastante grande. Tamaño de pecho doble.
+- Mochila Grande : una mochila bastante grande. Tamaño de pecho doble.
 ![](https://raw.githubusercontent.com/divisionind/BackpacksRemastered/master/screenshots/backpack-large.png)
 
--Mochila Vinculado : una mochila capaz de interactuar con muchos tipos diferentes de contenedores: cofres, cofres dobles, hornos, etc. Funciona a cualquier distancia, incluso a través de las dimensiones. Es la mochila definitiva.
+- Mochila Vinculado : una mochila capaz de interactuar con muchos tipos diferentes de contenedores: cofres, cofres dobles, hornos, etc. Funciona a cualquier distancia, incluso a través de las dimensiones. Es la mochila definitiva.
 ![](https://raw.githubusercontent.com/divisionind/BackpacksRemastered/master/screenshots/backpack-linked.png)
    ### Plugin 
