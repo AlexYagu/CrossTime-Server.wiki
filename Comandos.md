@@ -3,5 +3,7 @@ En el siguiente menu podras encontrar de los comandos esenciales hasta de difere
 
 ## Menu:
    ### Esenciales
+          * Home y Sethome
 
+   ### Plugin 
 
