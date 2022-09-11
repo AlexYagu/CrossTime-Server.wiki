@@ -1,6 +1,7 @@
 En el server existen diversos items que podras obtener en diferentes areas, mesas de trabajos, tradeos o por misiones!
 
-## Menu:
+Para poder abir las mochilas deberas usar la pluma(llave) teniendo equipado la mochila en el slot de la pechera.
+Pd: se pueden stalkear mochilas dentro de mochilas (Usalo para optimizar espacio y organizarte mejor.)
    ### Backpack / Mochilas
 - ### Llave para abrir las mochilas:
 ![](https://raw.githubusercontent.com/divisionind/BackpacksRemastered/master/screenshots/backpack-key.png)
